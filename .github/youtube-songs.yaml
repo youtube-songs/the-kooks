@@ -1,0 +1,461 @@
+country: PL
+title: The Kooks
+
+'Inside In/Inside Out':
+    'Seaside':
+        id: TqFSaKZP-UE
+    'See the World':
+        id: sU5e0wtiw1Y
+    'Sofa Song':
+        id: rR4Ya_N8jDY
+    "Eddie's Gun":
+        id: yDN6p2Eeh2s
+    'Ooh La':
+        id: gsEcl1vp85s
+    "You Don't Love Me":
+        id: b252lVMjxJo
+    'She Moves in Her Own Way':
+        id: h6oRVkELEFU
+    'Matchbox':
+        id: XHpXR7AnQeo
+    'Naïve':
+        id: mjaDHD1E8Bs
+    'I Want You':
+        id: ce0jngs9Hrs
+    'If Only':
+        id: fastCOtSgfM
+    'Jackie Big Tits':
+        id: v6aq7E0fwTY
+    'Time Awaits':
+        id: MueKbasnqcc
+    'Got No Love':
+        id: ykvg9u-gvfY
+    'Tell Them from Me':
+        id: N-B2-aPV81s
+        source: 15th anniversary edition
+    '1984':
+        id: euq3zNTUrFU
+        source: 15th anniversary edition
+    'Theory of a Pop Star':
+        id: GGnU226sKLo
+        source: 15th anniversary edition
+    'Inaudible Melodies':
+        id: m7l7rWObcU4
+        cover: Jack Johnson
+        source: 15th anniversary edition
+    'Bus Song':
+        id: 8M7e8FwKpcs
+        source: B-side of "Eddie's Gun"
+    'California':
+        id: TT4qN6dI9-I
+        cover: Mason Jennings
+        source: B-side of "Eddie's Gun"
+    'Be Mine':
+        id: -UNOYcbL2SE
+        source: B-side of "Sofa Song"
+    'Something to Say':
+        id: 59ThaJLOWtM
+        source: B-side of "Sofa Song"
+    'Put Your Back to My Face':
+        id: oO1ZzAfWBDo
+        source: B-side of "Sofa Song"
+    'Slave to the Game':
+        id: cjtp2L7o_fE
+        source: B-side of "You Don't Love Me"
+    'Lonely Cat':
+        id: NDhZTUSnZJo
+        source: B-side of "You Don't Love Me"
+    'The Window Song':
+        id: zDRnSOS81YA
+        source: B-side of "You Don't Love Me"
+    'Hiding Low':
+        id: -bvIPx2eYnY
+        source: B-side of "Naïve"
+    'I Love That Girl':
+        id: 9Itv4yL7JlA
+        source: B-side of "Naïve"
+    'Tea and Biscuits':
+        id: 5fdR2Y1AmGc
+        source: B-side of "Naïve"
+    'I Already Miss You':
+        id: sXpg4kqHEcI
+        source: B-side of "She Moves in Her Own Way"
+    'Do You Love Me Still?':
+        id: ewyqXB55mI4
+        source: B-side of "She Moves in Her Own Way"
+    'In My Opinion':
+        id: hlMWsQ7TGO4
+        source: B-side of "She Moves in Her Own Way"
+    'Give In':
+        id: x5E6g0rmZCs
+        source: B-side of "She Moves in Her Own Way"
+    'Ask Me':
+        id: w0Epfx9oTdY
+        source: B-side of "Ooh La"
+    "I Don't Mind":
+        id: Wh0RCt6bMOs
+        source: B-side of "Ooh La"
+    'The King & I':
+        id: YirQEfyB178
+        source: '"Colours Are Brighter" compilation album'
+    'Crazy':
+        id: uyC19gifBeE
+        cover: Gnarls Barkley
+        live: Radio 1 Live Lounge 2006
+        source: '"Radio 1''s Live Lounge" compilation album'
+    'All That She Wants':
+        id: Dyi43UB7Ywo
+        cover: Ace of Base
+        source: '"Radio 1: Established 1967" compilation album'
+    'Pull Me In':
+        id: c9WucvMB6KA
+        source: '"Pull Me In" fan club single'
+    'Young Folks':
+        id: rqUcvqHNy9k
+        cover: Peter Bjorn and John
+        source: '"NME Awards 2008" compilation album'
+    "Constantine's Love":
+        id: Ax8dHMDV9ZQ
+        source: '"The Best of... So Far" compilation album'
+    'Lesson Number 3':
+        id: 2UsofvIJ_rs
+        source: '"The Best of... So Far" compilation album'
+
+'Konk':
+    'See the Sun':
+        id: 5TDj_xZps1o
+    'Always Where I Need to Be':
+        id: Vjkkh45J-gI
+    'Mr. Maker':
+        id: fOs35g-c8Y0
+    'Do You Wanna':
+        id: vn70_JzkGGE
+    'Gap':
+        id: GlhseZIdk6o
+    'Love It All':
+        id: HyZxIcXUs24
+    'Stormy Weather':
+        id: s3WZc-aaNvc
+    'Sway':
+        id: u6Sb8_WNyD4
+    'Shine On':
+        id: eX9CnLAZbD0
+    'Down to the Market':
+        id: JjflzKrjxmI
+    'One Last Time':
+        id: e0sOffVkuJo
+    'Tick of Time':
+        id: IhY1l-PXB_M
+    'All Over Town':
+        id: QGUEIvrA2-Q
+    'Watching the Ships Roll In':
+        id: fum7ZNJMem4
+        source: special edition
+    'Eaten by Your Lover':
+        id: DKNscqEc2Po
+        source: special edition
+    'No Longer':
+        id: GcsydfYAExY
+        source: special edition
+    'Fa La La':
+        id: gcj2SIgK1PY
+        source: special edition
+    'Nothing Ever Changes':
+        id: toHlxO4acQY
+        source: special edition
+    'By My Side':
+        id: AVVlJhYmWEM
+        source: special edition
+    'Hatful of Love':
+        id: lZ3GBNlOcSY
+        source: special edition
+    'Brooklyn':
+        id: AO7wnn9rLsE
+        source: special edition
+    'Bad Taste in My Mouth':
+        id: 3FoGc1405hg
+        source: iTunes edition bonus
+    'Vicious':
+        id: 4nQvQgL-EOs
+        source: iTunes edition bonus
+    'Walk Away':
+        id: PfdXGDKDWLI
+        source: B-side of "Always Where I Need to Be"
+    'Always Free':
+        id: iO-8xKSKg2E
+        source: B-side of "Always Where I Need to Be"
+    'Mrs. Thompson':
+        id: mBAH4PJOrSk
+        source: B-side of "Always Where I Need to Be"
+    'Louby Loo':
+        id: yDMRK2XDdMc
+        source: B-side of "Shine On"
+    'Come On Down':
+        id: luvhHiJ7uak
+        source: B-side of "Shine On"
+    'Stole Away':
+        id: TwIt5vZvkcc
+        source: B-side of "Sway"
+    'It Can Be So Hard':
+        id: 1d2seUQNkd8
+        source: B-side of "Sway"
+    'Victoria':
+        id: feH_xi2SicY
+        cover: The Kinks
+        source: '"War Child Presents Heroes" compilation album'
+    'Kids (MGMT cover)':
+        id: Psk09J-ZqXU
+        cover: MGMT
+        live: triple j Like A Version 2008
+        source: '"Like A Version 5" compilation album'
+    'Disappear':
+        id: euZRtqcz6gI
+        source: '"The Best of... So Far" compilation album'
+
+'Junk of the Heart':
+    'Junk of the Heart (Happy)':
+        id: KuVt9Cnbhwg
+    "How'd You Like That":
+        id: emnRE6MUbzs
+    'Rosie':
+        id: knjZ0mJNtc4
+    'Taking Pictures of You':
+        id: 92J6b9rW4uM
+    'Fuck the World Off':
+        id: T_yY5dywUko
+    'Time Above the Earth':
+        id: mS1NfbNdWzk
+    'Runaway':
+        id: px3doF7aR1k
+    'Is It Me':
+        id: 1sET6nHDPMo
+    'Killing Me':
+        id: f5Khl3XMtPs
+    'Petulia':
+        id: WhHBFttmii0
+    'Eskimo Kiss':
+        id: U9yyekLyx7Y
+    'Mr. Nice Guy':
+        id: ASQuSWu8zGE
+    'Carried Away':
+        id: 7jQZ9CLHwx4
+        source: iTunes edition bonus
+    'The Saboteur':
+        id: nE4iBVmb6u4
+        source: iTunes edition bonus
+    'Good Times':
+        id: uSV2UCqeONo
+        source: Japanese edition bonus
+    'Winds of Change':
+        id: 1WHxKb_rFxM
+        source: B-side of "Junk of the Heart (Happy)"
+    'Outstanding':
+        id: wHaiqWLk6lw
+        source: B-side of "Junk of the Heart (Happy)"
+    'Pumped Up Kicks':
+        id: TZLc4tqdXsA
+        cover: Foster the People
+        live: Radio 1 Live Lounge 2011
+        source: '"Radio 1''s Live Lounge – Volume 6" compilation album'
+    'All Through Your Life':
+        id: 55EljhkrPP0
+        source: '"Unshelved: Pt. II" EP'
+    "You Can't Take Yourself":
+        id: taM7NCWJ_uo
+        source: '"Unshelved: Pt. II" EP'
+    'Window to the Soul':
+        id: 9AaWwoOegVs
+        source: '"Unshelved: Pt. III" EP'
+
+'Listen':
+    'Around Town':
+        id: uHT9WJeBWfQ
+    'Forgive & Forget':
+        id: UQO5LSdcsOs
+    'Westside':
+        id: cs3LzD3X4pg
+    'See Me Now':
+        id: u-8nQIHYOzc
+    'It Was London':
+        id: vo-EsjZWqOE
+    'Bad Habit':
+        id: jk8na_qWZp4
+    'Down':
+        id: UbJbIXmzYmk
+    'Dreams':
+        id: EiWK0UKFeFQ
+    'Are We Electric':
+        id: wwnTd8HvPZk
+    'Sunrise':
+        id: uGEVZuzlMRo
+    'Sweet Emotion':
+        id: e6ED17S7OkU
+    'Murderer':
+        id: XeYJqyswCT8
+        source: deluxe edition
+    'Icons':
+        id: VJWETCfatD8
+        source: deluxe edition
+    'Keep Your Head Up':
+        id: MF9BiBgdixE
+        source: deluxe edition
+    'Backstabber':
+        id: upeaJexjvIc
+        source: deluxe edition
+    'Hooray for Henry':
+        id: T1KaezEFpqA
+        source: B-side of "Down"
+    'Hold On':
+        id: EfBueMeaFHI
+        source: B-side of "Down"
+    'Melody Maker':
+        id: XDw5pGINv28
+        source: B-side of "Down"
+    "She Don't Love You":
+        id: uFR5jgdSLFo
+        source: B-side of "Forgive & Forget"
+    'Creatures of Habit':
+        id: mfLNUTIoNdw
+        source: '"Creatures of Habit" single'
+    'Suburbs':
+        id: eodYHqGgzMc
+        source: '"The Best of... So Far" compilation album'
+    'Catch That':
+        id: tPcOft28iak
+        source: '"The Best of... So Far" compilation album'
+
+"Let's Go Sunshine":
+    'Intro':
+        id: 2yuQUKdQjVI
+    'Kids':
+        id: XCwwlKMS2FA
+    'All the Time':
+        id: gp-RwFbqVY0
+    'Believe':
+        id: g5K1NxAlhOc
+    'Fractured and Dazed':
+        id: tV7rnJJm_hI
+    'Chicken Bone':
+        id: nBfXjrNydKU
+    'Four Leaf Clover':
+        id: tfgkicoXPtA
+    'Tesco Disco':
+        id: lkjc5HcUmiE
+    'Honey Bee':
+        id: XVoCLzlxEkc
+    'Initials for Gainsbourg':
+        id: KaeDLDqD8qo
+    'Pamela':
+        id: VB4HEPod1hU
+    'Picture Frame':
+        id: yW-yFWoaOfc
+    'Swing Low':
+        id: JTWPmsTnUrE
+    'Weight of the World':
+        id: vZosjse3pus
+    'No Pressure':
+        id: dCl6AWvVInc
+    'The Argument':
+        id: _Y9Rl4FUeaU
+        source: pre-order flexi disc bonus
+    'Got Your Number':
+        id: PjnI-2_1o_U
+        source: Japanese edition bonus
+    'Be Who You Are':
+        id: 5GRrs5eqg6c
+        source: '"The Best of... So Far" compilation album'
+    'Broken Vow':
+        id: --yys-81IB8
+        source: '"The Best of... So Far" compilation album'
+    'Feel It Still':
+        id: rmYam_RNW8s
+        cover: Portugal. The Man
+        live: triple j Like A Version 2018
+        source: '"Like A Version 14" compilation album'
+    'Hold Tight':
+        id: -bkhc6lKaVc
+        source: single by 900 Miles
+    'Someone Like You':
+        id: Wmw1XxR64Jk
+        cover: Adele
+        live: Deezer Session 2018
+        source: '"Deezer Sessions" EP'
+    'So Good Looking':
+        id: 7m7fMdK3Q6w
+        source: '"So Good Looking" single'
+    'Agnostic':
+        id: W-memO_uVfc
+        source: '"Unshelved: Pt. I" EP'
+    'Femme Fatale':
+        id: pGwUVrcJbQg
+        source: '"Unshelved: Pt. I" EP'
+    'Oil':
+        id: RObUAM08Qgs
+        source: '"Unshelved: Pt. I" EP'
+    'England in the Sun':
+        id: T_7Y18-_-r4
+        source: '"Unshelved: Pt. II" EP'
+    '17':
+        id: Ag8mpFJKNLY
+        source: '"Unshelved: Pt. III" EP'
+    'Off My Knees':
+        id: Yv0RZH4io2M
+        source: '"Unshelved: Pt. III" EP'
+    'Let It Go':
+        id: vCkkZ9DSW-U
+        source: '"Unshelved: Pt. III" EP'
+    'Belly Love':
+        id: 0DfcIfoLoSA
+        source: '"Unshelved: Pt. III" EP'
+    'Hey Love':
+        id: ql08oS9x6lg
+        source: single by filous
+
+'10 Tracks to Echo in the Dark':
+    'Connection':
+        id: 72ePrFDvYt0
+    'Cold Heart':
+        id: QgadGMdsRBY
+    'Jesse James':
+        id: Z9DYo-U5ptw
+    'Closer':
+        id: CsRKiukczJA
+    'Sailing on a Dream':
+        id: vQEszqSPNXQ
+    'Beautiful World':
+        id: U9sF7VCTfvw
+    'Modern Days':
+        id: 2oJ34wug578
+    'Oasis':
+        id: K78cANAaKuc
+    '25':
+        id: fPYAsB9Vp6A
+    'Without a Doubt':
+        id: Rih0UKxr7tA
+    'Jeanie':
+        id: WuRr3lTUYrU
+        source: '"Jeanie" single'
+
+'Never/Know':
+    'Never Know':
+        id: XxFFX6sCzSw
+    'Sunny Baby':
+        id: NDlsjL72au8
+    'All Over the World':
+        id: keVmDY6LWWA
+    'If They Could Only Know':
+        id: _YFEevGtEJ0
+    'China Town':
+        id: IRcOoiy2NuU
+    'Compass Will Fracture':
+        id: evayzUDHV3M
+    'Tough at the Top':
+        id: 3jINKPUyYAI
+    'Arrow Through Me':
+        id: nJWzhiiCU08
+    'Echo Chamber':
+        id: LCYMDAiiPkQ
+    'Let You Go':
+        id: 0nAFT86rAQA
+    'Talk About It':
+        id: 0QJy_4QC_m4
